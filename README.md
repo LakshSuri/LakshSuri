@@ -4,16 +4,16 @@ Exploring quantitative finance through mathematical modeling, numerical methods,
 
 My interests include derivatives valuation, stochastic processes, portfolio optimization, quantitative risk analysis, and scientific computing.
 
-**[Project Portfolio](https://github.com/LakshSuri/coding-journey) · [Research Application](https://derivatives-research-lab.streamlit.app) · [Repositories](https://github.com/LakshSuri?tab=repositories)**
+**[Coding Journey — Portfolio Hub](https://github.com/LakshSuri/coding-journey) · [Research Application](https://derivatives-research-lab.streamlit.app) · [Repositories](https://github.com/LakshSuri?tab=repositories)**
 
 ## Featured Projects
 
 | Project | Research Area | Status |
 |---|---|---|
-| [Derivatives Pricing Laboratory](https://github.com/LakshSuri/derivatives-pricing-lab) | Derivatives valuation and numerical methods | v1.1.0 |
-| [Finance Calculator](https://github.com/LakshSuri/finance-calculator) | Financial mathematics and scenario analysis | v1.0.0 |
-| [Monte Carlo Simulator](https://github.com/LakshSuri/monte-carlo-simulator) | Statistical simulation | Foundational project |
 | [Coding Journey](https://github.com/LakshSuri/coding-journey) | Portfolio documentation and research roadmap | Active |
+| [Finance Calculator](https://github.com/LakshSuri/finance-calculator) | Financial mathematics and scenario analysis | v1.0.0 |
+| [Derivatives Pricing Laboratory](https://github.com/LakshSuri/derivatives-pricing-lab) | Derivatives valuation and numerical methods | v1.1.0 |
+| [Monte Carlo Simulator](https://github.com/LakshSuri/monte-carlo-simulator) | Statistical simulation | Foundational project |
 
 ## Research Interests
 
@@ -57,5 +57,4 @@ These projects represent ongoing learning and future development objectives.
 - Transparent model assumptions
 - Modular software architecture
 - Technical documentation
-
 Explore [Coding Journey](https://github.com/LakshSuri/coding-journey) for detailed project information, mathematical foundations, and the development roadmap.
